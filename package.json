@@ -1,0 +1,12 @@
+{
+  "name": "maintainiq",
+  "version": "1.0.0",
+  "description": "MaintainIQ — Asset Maintenance Management Platform",
+  "scripts": {
+    "build": "echo 'Static site, no build step required'",
+    "dev": "npx serve ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT"
+}
